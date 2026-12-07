@@ -1,24 +1,39 @@
-// File with team details and who did which part of the code
-SECTION:       S05
 
-ZIP_FILE:      CS213_A2_Part2_S05_ID1_ID2_ID3_ID4.zip
+SECTION:       S29,30
 
-ID1:           20250001
-NAME1:         Full Name
-FILES1:        Memory.h, Memory.cpp
+ZIP_FILE:      CS213_A3_Part1_S29_30_20250664_20251529_20251555_20250108.zip
 
-ID2:           20250002
-NAME2:         Full Name
-FILES2:        CPU.h, CPU.cpp
+ID1:           20251555
+NAME1:         Nourhan Atef Abd El-Salam
+FILES1:        Report including  
+                   description of classes
+                         Challenges
+                      APIE principles
+                       Numerical Game
+                      Create GitHub repo
 
-ID3:           20250003
-NAME3:         Full Name
-FILES3:        Machine.h, Machine.cpp
 
-ID4:           20250004
-NAME4:         Full Name
-FILES4:        A2-S05-IDs.cpp
+ID2:           20251529
+NAME2:         Nourhan Ameen Moustafa
+FILES2:        Memory game (#13) the MemoryUI files
+              Code integration and Implementation
+                    Menu of games
 
-GITHUB:        https://github.com/...
-VIDEO_DESIGN:  https://youtube.com/...
-VIDEO_GUI:     https://youtube.com/...   (leave blank if no GUI)
+
+ID3:           20250664
+NAME3:         Malak Mohamed Abdelmonem
+FILES3:        Numerical game
+                  Snapshots
+               UML diagram for the framework and XO classes
+               Explanation in writing how the framework extended
+
+
+ID4:           20250108
+NAME4:         Aya Rasmy Abdelazim
+FILES4:        Memory game 13 memory xo board files
+                    Challenges
+                 APIE principles
+
+
+GITHUB:        https://github.com/nourhan11atef/OOP_Assignment3/tree/main 
+
