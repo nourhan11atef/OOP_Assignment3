@@ -3,13 +3,13 @@
 #include <iostream>
 #include <limits>
 
-// ==================== NumericalBoard ====================
+//  NumericalBoard
 
 NumericalBoard::NumericalBoard()
     : bgf::Board<int>(3, 3, BLANK) {
 }
 
-// Check if a number (1 to 9) is already placed somewhere on the board
+// Check if a number (1 to 9) is already placed
 bool NumericalBoard::is_number_used(int number) const {
     for (int i = 0; i < rows; ++i) {
         for (int j = 0; j < columns; ++j) {
@@ -61,14 +61,10 @@ bool NumericalBoard::undo_move(const bgf::Move<int>& move) {
     return true;
 }
 
-// Three cells are a winning line if all of them are filled and they add up to 15
 bool NumericalBoard::line_is_15(int a, int b, int c) {
     return a != BLANK && b != BLANK && c != BLANK && a + b + c == 15;
 }
 
-// The game stops as soon as a line reaches 15, so if a line sums to 15
-// it must have been made by the player who just moved.
-// That's why we don't need to look at which player is asking.
 bool NumericalBoard::is_win(const bgf::Player<int>& player) const {
     for (int i = 0; i < 3; ++i) {
         // row i and column i
@@ -91,8 +87,7 @@ std::unique_ptr<bgf::Board<int>> NumericalBoard::clone() const {
     return std::make_unique<NumericalBoard>(*this);
 }
 
-// symbol is ODD_PLAYER or EVEN_PLAYER, so we try every unused number of that kind
-// in every empty cell
+
 std::vector<bgf::Move<int>> NumericalBoard::get_valid_moves(int symbol) const {
     std::vector<bgf::Move<int>> moves;
 
@@ -112,13 +107,12 @@ std::vector<bgf::Move<int>> NumericalBoard::get_valid_moves(int symbol) const {
     return moves;
 }
 
-// ==================== NumericalConsoleUI ====================
+// NumericalConsoleUI
 
 NumericalConsoleUI::NumericalConsoleUI()
     : bgf::ConsoleUI<int>(3) {
 }
 
-// Same layout as the framework's version, but empty cells (0) are left blank
 void NumericalConsoleUI::display_board_matrix(const std::vector<std::vector<int>>& matrix) const {
     int rows = static_cast<int>(matrix.size());
     int cols = static_cast<int>(matrix[0].size());
@@ -150,7 +144,7 @@ std::array<std::shared_ptr<bgf::Player<int>>, 2> NumericalConsoleUI::setup_playe
         case bgf::PlayerType::RANDOM:
             return std::make_shared<bgf::RandomPlayer<int>>(name, symbol);
         case bgf::PlayerType::AI:
-            // There is no smart AI for this game yet, so we use a random player
+            //  we use a random player
             std::cout << "Smart AI is not available for this game. Using Random Computer.\n";
             return std::make_shared<bgf::RandomPlayer<int>>(name, symbol);
         case bgf::PlayerType::HUMAN:
