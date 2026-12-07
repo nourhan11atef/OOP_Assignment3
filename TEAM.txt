@@ -5,7 +5,7 @@ ZIP_FILE:      CS213_A3_Part1_S29_30_20250664_20251529_20251555_20250108.zip
 
 ID1:           20251555
 NAME1:         Nourhan Atef Abd El-Salam
-FILES1:        Report including  
+Role:        Report including  
                    description of classes
                          Challenges
                       APIE principles
@@ -15,14 +15,14 @@ FILES1:        Report including
 
 ID2:           20251529
 NAME2:         Nourhan Ameen Moustafa
-FILES2:        Memory game (#13) the MemoryUI files
+Role:        Memory game (#13) the MemoryUI files
               Code integration and Implementation
                     Menu of games
 
 
 ID3:           20250664
 NAME3:         Malak Mohamed Abdelmonem
-FILES3:        Numerical game
+Role:        Numerical game
                   Snapshots
                UML diagram for the framework and XO classes
                Explanation in writing how the framework extended
@@ -30,7 +30,7 @@ FILES3:        Numerical game
 
 ID4:           20250108
 NAME4:         Aya Rasmy Abdelazim
-FILES4:        Memory game 13 memory xo board files
+Role:        Memory game 13 memory xo board files
                     Challenges
                  APIE principles
 
