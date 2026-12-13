@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.1)
+cmake_minimum_required(VERSION 4.0.2)
 project(Game_assignment)
 
 set(CMAKE_CXX_STANDARD 20)
@@ -9,4 +9,10 @@ add_executable(Game_assignment main.cpp
         "MemoryUI.cpp"
         "MemoryUI.h"
 "Numerical_Game.cpp"
-"Numerical_Game.h")
+"Numerical_Game.h"
+
+        "FourByFour_Game.cpp"
+        "FourByFour_Game.h"
+        "Pyramid_Game.cpp"
+        "Pyramid_Game.h"
+        )

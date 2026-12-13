@@ -183,7 +183,7 @@ std::optional<bgf::Move<int>> NumericalConsoleUI::get_human_move(const bgf::Play
         std::cin.clear();
         std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
         std::cout << "Invalid input. Enter x y (0 to 2) and a number (1 to 9): ";
-    }
+        }
 
     // Wrong kind of number (odd/even): the engine will print "Invalid move" and ask again
     if ((number % 2 == 1) != is_odd_player) {
