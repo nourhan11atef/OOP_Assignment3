@@ -17,4 +17,6 @@ add_executable(Game_assignment main.cpp
         "Pyramid_Game.h"
         "SUS_Game.h"
         "SUS_Game.cpp"
+        "FourInARow_Game.h"
+        "FourInARow_Game.cpp"
         )
