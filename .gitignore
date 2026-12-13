@@ -3,3 +3,5 @@ cmake-build-*/
 *.exe
 *.obj
 *.o
+/.vs
+/out/build/x64-Debug
