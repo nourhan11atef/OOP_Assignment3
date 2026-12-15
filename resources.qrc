@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>fonts/LuckiestGuy-Regular.ttf</file>
+        <file>fonts/LilitaOne-Regular.ttf</file>
+    </qresource>
+</RCC>
